@@ -24,7 +24,8 @@ async function loadGitHubProjects() {
   try {
     const res = await fetch('https://api.github.com/users/Madeswaran2112/repos?sort=updated&per_page=12');
     if (!res.ok) throw new Error('GitHub API unavailable');
-    const repos = (await res.json()).filter(r => !r.fork && !r.archived).slice(0, 6);
+    const hiddenRepos = ['project-phase1', 'arivukkalanjiyam', 'tringring-portfolio'];
+    const repos = (await res.json()).filter(r => !r.fork && !r.archived && !hiddenRepos.includes(r.name.toLowerCase())).slice(0, 6);
 
     if (!repos.length) {
       container.innerHTML = `<div class="repo-loading">No non-fork public repositories are available to show yet. <a href="https://github.com/Madeswaran2112?tab=repositories" target="_blank" rel="noopener">Open GitHub ↗</a></div>`;
