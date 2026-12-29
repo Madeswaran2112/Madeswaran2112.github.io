@@ -56,3 +56,10 @@ body.cursor-hover .cursor-ring{width:55px;height:55px;border-color:rgba(138,108,
   .featured-project:before,.section-head h2,.hero-copy .eyebrow,.hero-visual{animation:none!important}
   .btn:after{display:none}
 }
+
+/* Project links + stacked entries */
+.project-link{display:inline-block;margin-top:18px;font-size:11px;text-transform:uppercase;letter-spacing:1px;color:var(--cyan);border:1px solid var(--line);border-radius:8px;padding:9px 13px;transition:.25s}
+.project-link:hover{border-color:var(--cyan);transform:translateY(-2px)}
+.featured-project + .featured-project{border-top:0}
+.experience + .experience{border-top:0}
+@media(max-width:600px){.project-link{display:block;text-align:center}}

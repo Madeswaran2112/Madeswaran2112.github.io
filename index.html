@@ -20,7 +20,7 @@
     <button class="menu" aria-label="Toggle navigation" aria-expanded="false">☰</button>
     <nav>
       <a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a>
-      <a href="#projects">Projects</a><a href="#experience">Experience</a>
+      <a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#leadership">Leadership</a>
       <a href="#education">Education</a><a href="#contact">Contact</a>
     </nav>
     <a class="nav-cta" href="Madeswaran_Resume.pdf" download>Resume ↓</a>
@@ -51,13 +51,13 @@
           <img src="profile.png" alt="Madeswaran profile photo">
           <div class="photo-bottom"><span>Chennai, India</span><span>01 / 01</span></div>
         </div>
-        <div class="floating-card card-one"><b>7.66</b><small>CGPA / 10</small></div>
-        <div class="floating-card card-two"><b>01</b><small>Featured project</small></div>
+        <div class="floating-card card-one"><b>7.7</b><small>CGPA / 10</small></div>
+        <div class="floating-card card-two"><b>03</b><small>Featured projects</small></div>
       </div>
     </section>
 
     <div class="marquee" aria-label="Technology list">
-      <div>PYTHON <i>✦</i> JAVA <i>✦</i> JAVASCRIPT <i>✦</i> HTML <i>✦</i> CSS <i>✦</i> MYSQL <i>✦</i> UI/UX <i>✦</i> PYTORCH <i>✦</i> GIT <i>✦</i> FIGMA <i>✦</i></div>
+      <div>REACT <i>✦</i> FIREBASE <i>✦</i> NODE.JS <i>✦</i> PYTHON <i>✦</i> JAVA <i>✦</i> JAVASCRIPT <i>✦</i> HTML <i>✦</i> CSS <i>✦</i> MYSQL <i>✦</i> UI/UX <i>✦</i> PYTORCH <i>✦</i> GIT <i>✦</i> FIGMA <i>✦</i></div>
     </div>
 
     <section id="about" class="section">
@@ -78,7 +78,7 @@
         <article class="skill reveal"><div class="skill-title"><h3>SQL / MySQL</h3><b>82%</b></div><div class="bar"><span style="--p:82%"></span></div><p>Database · Queries</p></article>
         <article class="skill reveal"><div class="skill-title"><h3>UI/UX · Figma</h3><b>85%</b></div><div class="bar"><span style="--p:85%"></span></div><p>Prototyping · User-centered design</p></article>
       </div>
-      <div class="tool-cloud reveal"><span>Git</span><span>GitHub</span><span>Google Colab</span><span>Visual Studio</span><span>MongoDB</span><span>SQLite</span><span>Flask</span><span>Django</span><span>PyTorch</span></div>
+      <div class="tool-cloud reveal"><span>React</span><span>Firebase</span><span>Node.js</span><span>NestJS</span><span>Vite</span><span>Postman</span><span>VS Code</span><span>Git</span><span>GitHub</span><span>Google Colab</span><span>Visual Studio</span><span>MongoDB</span><span>SQLite</span><span>Flask</span><span>Django</span><span>PyTorch</span></div>
       <p class="skill-note">Skill percentages are portfolio indicators, not formal assessment scores.</p>
     </section>
 
@@ -88,12 +88,34 @@
       <article class="featured-project reveal">
         <div class="project-index">01</div>
         <div>
-          <div class="project-meta"><span>FEATURED PROJECT</span><span>AI · PRIVACY · SUSTAINABILITY</span></div>
+          <div class="project-meta"><span>FEATURED PROJECT</span><span>WEB APP · FIREBASE · 5,000 STUDENTS</span></div>
+          <h3>SEC Hostel Web App</h3>
+          <p>Official hostel room booking web app for Saveetha Engineering College, built for 5,000 students. Students form groups with invite codes in Phase 1 and book rooms in Phase 2, including partial group booking where a smaller group can book a bigger sharing room and the remaining beds stay open. Separate Admin, Boys Hostel and Girls Hostel dashboards with role-based access.</p>
+          <div class="tags"><span>JavaScript</span><span>HTML</span><span>CSS</span><span>Firebase Auth</span><span>Firestore</span><span>UI/UX</span></div>
+          <a class="project-link" href="https://sechostel.in" target="_blank" rel="noopener">Visit sechostel.in ↗</a>
+        </div>
+      </article>
+
+      <article class="featured-project reveal">
+        <div class="project-index">02</div>
+        <div>
+          <div class="project-meta"><span>PROJECT</span><span>AI · PRIVACY · SUSTAINABILITY</span></div>
           <h3>Smart Meal Planner</h3>
           <p>Artificial Intelligence Driven Federated Framework for Personalized, Privacy Preserving and Sustainable Meal Planning. The Smart Meal Planner combines AI and nutrition science to offer practical, personalized meal suggestions while aiming to reduce food waste and protect user data.</p>
           <div class="tags"><span>Python</span><span>HTML</span><span>CSS</span><span>JavaScript</span><span>MySQL</span><span>SQLite</span><span>NLP</span><span>ML</span><span>Flask</span><span>Django</span></div>
         </div>
       </article>
+
+      <article class="featured-project reveal">
+        <div class="project-index">03</div>
+        <div>
+          <div class="project-meta"><span>PROJECT</span><span>AI · NETWORK SECURITY</span></div>
+          <h3>GCN Lateral Movement Detection</h3>
+          <p>Graph Convolutional Network based framework for detecting lateral movement in enterprise networks from real-time NetFlow data. Hosts and IP addresses are modelled as graph nodes and network flows as edges, with real-time ingestion, inference and alerting for suspicious movement inside the network.</p>
+          <div class="tags"><span>Python</span><span>PyTorch</span><span>PyTorch Geometric</span><span>NetworkX</span><span>Scikit-learn</span></div>
+        </div>
+      </article>
+
 
       <div class="github-head reveal"><div><p class="eyebrow">LIVE FROM GITHUB</p><h3>More projects from my repositories</h3></div><a href="https://github.com/Madeswaran2112?tab=repositories" target="_blank" rel="noopener">View all repositories ↗</a></div>
       <div id="github-projects" class="repo-grid">
@@ -104,18 +126,30 @@
     <section id="experience" class="section dark">
       <div class="section-head reveal"><span class="section-no">04</span><div><p class="eyebrow">EXPERIENCE</p><h2>Where I learned<br><em>by doing.</em></h2></div></div>
       <div class="experience reveal">
+        <div class="exp-date">SEP 2026<br>—<br>JAN 2027</div>
+        <div><p class="eyebrow">EDUFYI TECH SOLUTION · BANGALORE</p><h3>UI/UX Design Trainee</h3><ul><li>Worked on UI/UX design focused on intuitive interfaces, wireframing and prototyping.</li><li>Used design tools to turn ideas into clear, user-centered screens and flows.</li></ul></div>
+      </div>
+      <div class="experience reveal">
         <div class="exp-date">JAN 2025<br>—<br>FEB 2025</div>
         <div><p class="eyebrow">RETECH SOLUTION, PVT. LTD · CHENNAI</p><h3>UI/UX Design Trainee</h3><ul><li>Worked on a UI/UX design project focused on intuitive interfaces and prototypes.</li><li>Gained hands-on experience with design tools while improving creativity, problem-solving and user-centered design skills.</li></ul></div>
       </div>
     </section>
 
-    <section id="education" class="section">
-      <div class="section-head reveal"><span class="section-no">05</span><div><p class="eyebrow">EDUCATION</p><h2>My academic<br><em>foundation.</em></h2></div></div>
-      <div class="edu reveal"><div><p class="eyebrow">2023 — 2027</p><h3>Saveetha Engineering College</h3><p>B.E. Computer Science and Engineering · Chennai</p></div><strong>7.66<span>/10</span></strong></div>
+    <section id="leadership" class="section">
+      <div class="section-head reveal"><span class="section-no">05</span><div><p class="eyebrow">LEADERSHIP</p><h2>Leading beyond<br><em>the classroom.</em></h2></div></div>
+      <div class="experience reveal">
+        <div class="exp-date">CELANZA '27</div>
+        <div><p class="eyebrow">SAVEETHA ENGINEERING COLLEGE</p><h3>Corporate Relations Head</h3><ul><li>Corporate partner outreach and sponsor onboarding for CELANZA '27.</li><li>Stall management and hospitality management during the event.</li></ul></div>
+      </div>
     </section>
 
-    <section id="certifications" class="section dark">
-      <div class="section-head reveal"><span class="section-no">06</span><div><p class="eyebrow">CERTIFICATIONS</p><h2>Learning never<br><em>stops.</em></h2></div></div>
+    <section id="education" class="section dark">
+      <div class="section-head reveal"><span class="section-no">06</span><div><p class="eyebrow">EDUCATION</p><h2>My academic<br><em>foundation.</em></h2></div></div>
+      <div class="edu reveal"><div><p class="eyebrow">2023 — 2027</p><h3>Saveetha Engineering College</h3><p>B.E. Computer Science and Engineering · Chennai</p></div><strong>7.7<span>/10</span></strong></div>
+    </section>
+
+    <section id="certifications" class="section">
+      <div class="section-head reveal"><span class="section-no">07</span><div><p class="eyebrow">CERTIFICATIONS</p><h2>Learning never<br><em>stops.</em></h2></div></div>
       <div class="certs">
         <article class="cert reveal"><span>01</span><h3>Machine Learning</h3><p>SimpliLearn</p></article>
         <article class="cert reveal"><span>02</span><h3>IBM Datathon</h3><p>November 2, 2025</p></article>
@@ -124,7 +158,7 @@
     </section>
 
     <section id="contact" class="section contact">
-      <p class="eyebrow reveal">07 · CONTACT</p>
+      <p class="eyebrow reveal">08 · CONTACT</p>
       <h2 class="reveal">Let's build something<br><em>worth sharing.</em></h2>
       <p class="contact-sub reveal">Open to internships, collaboration and software development opportunities.</p>
       <div class="contact-actions reveal"><a class="btn primary" href="mailto:mmadeshwaran88@gmail.com">Start a conversation ↗</a><a class="btn ghost" href="Madeswaran_Resume.pdf" download>Download resume ↓</a></div>
